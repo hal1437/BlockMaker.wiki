@@ -16,6 +16,7 @@
 + GetJointPos
 
 自身を構成する点群。CPointは自分自身、それ以外は構成するCPointのポインタを返す。
+*indexは0から*
 
 
 ## Create関数

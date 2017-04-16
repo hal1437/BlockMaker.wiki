@@ -7,8 +7,8 @@ blocks
     hex (0 1 2 3 4 5 6 7) (10 10 10) simpleGrading (1 1 1)
 )
 ```
-左から順に括弧は、「ブロックの頂点番号」「各軸の分割数」「分割の倍率」を意味する。
-各数値は、最後の分割幅が最初の分割幅の何倍であるかを指定する。
+左から順に括弧は、「ブロックの頂点番号」「各軸の分割数」「分割の倍率」を意味する。  
+「分割の倍率」の各数値は、最後の分割幅が最初の分割幅の何倍であるかを指定する。
 
 ## 問題
 
@@ -68,3 +68,31 @@ blocks
 倍率をグラフに表すと右片上がりのグラフで下に凸になっている。
 
 ## 考察
+この格子幅は、指数関数<img src="http://latex.codecogs.com/gif.latex?y&space;=&space;1.8945e^{0.2558x}" title="y = 1.8945e^{0.2558x}" />にほぼ等しい。  
+格子分割のパラメータは、分割方向長さと分割数とGradingの引数によって決定するため、この近似式を導くことができる。
+
+## 式の導出
+分割方向長さをL、分割数をd、分割の引数をpとする。3つのパラメータから指数関数y=Ae^BxのAとBを求める。
+
+### Bの導出  
+d番目の分割幅は、1つ目の分割長さのp倍であるため、  
+
+<img src="http://latex.codecogs.com/gif.latex?\dpi{150}&space;\large&space;p&space;*&space;Ae^{B}&space;&=&space;Ae^{Bd}&space;\\" title="\large p * Ae^{B} &= Ae^{Bd} \\" />
+
+両辺をAで割ってAを削除  
+<img src="http://latex.codecogs.com/gif.latex?\dpi{150}&space;\large&space;p&space;*&space;e^{B}&space;=&space;e^{Bd}" title="\large p * e^{B} = e^{Bd}" />  
+
+e^Bを右辺に移項  
+<img src="http://latex.codecogs.com/gif.latex?\dpi{150}&space;\large&space;p&space;=&space;\frac{e^{Bd}}{e^B}" title="\large p = \frac{e^{Bd}}{e^B}" />  
+
+指数法則より、除算を減算に  
+<img src="http://latex.codecogs.com/gif.latex?\dpi{150}&space;\large&space;p&space;=&space;e^{Bd-B}" title="\large p = e^{Bd-B}" />  
+
+Bを括弧でまとめて  
+<img src="http://latex.codecogs.com/gif.latex?\dpi{150}&space;\large&space;p&space;=&space;e^{B(d-1)}" title="\large p = e^{B(d-1)}" />  
+
+両辺にlogxを適用して  
+<img src="http://latex.codecogs.com/gif.latex?\dpi{150}&space;\large&space;\log_ep&space;=&space;B(d-1)" title="\large \log_ep = B(d-1)" />  
+
+Bについて解く  
+<img src="http://latex.codecogs.com/gif.latex?\dpi{150}&space;\large&space;B&space;=&space;\frac{\log_ep}{d-1}" title="\large B = \frac{\log_ep}{d-1}" />  

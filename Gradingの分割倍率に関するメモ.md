@@ -12,10 +12,7 @@ blocks
 
 ## 問題
 
-最初と最後の倍率の差は定義できるが、その間の境界はどのような倍率で定義されるか。
-
-## 実験ファイル
-
+最初と最後の倍率の差は定義できるが、その間の境界はどのような倍率で定義されるか、検証、予想する。  
 以下のようにBlockMeshを定義した。
 ```
 vertices
@@ -37,7 +34,7 @@ blocks
 ```
 
 ## 結果
-以下生成ファイルから一部抜粋
+以下blockMesh生成ファイルから一部抜粋
 ```
 (0 0 0)
 (2.446810851 0 0)
@@ -51,8 +48,9 @@ blocks
 (75.53189149 0 0)
 (100 0 0)
 ```
-各格子の大きさはと、最初の格子と比較した倍率を以下に記した。
+各格子の大きさと、最初の格子と比較した倍率は以下のようになった。
 ```
+大きさ            倍率
 2.446810851	1
 3.160177736	1.291549665
 4.081526495	1.668100537
@@ -96,3 +94,21 @@ Bを括弧でまとめて
 
 Bについて解く  
 <img src="http://latex.codecogs.com/gif.latex?\dpi{150}&space;\large&space;B&space;=&space;\frac{\log_ep}{d-1}" title="\large B = \frac{\log_ep}{d-1}" />  
+
+### Aの導出
+全ての格子幅の和は、分割方向長さLに等しい。  
+<img src="http://latex.codecogs.com/gif.latex?\dpi{150}&space;\large&space;L&space;=&space;\sum_{n=1}^{10}Ae^{Bn}" title="\large L = \sum_{n=1}^{d}Ae^{Bn}" />
+
+Aについて解く  
+<img src="http://latex.codecogs.com/gif.latex?\dpi{150}&space;\large&space;A&space;=&space;\frac{L}{\sum_{n=1}^{10}e^{Bn}}" title="\large A = \frac{L}{\sum_{n=1}^{d}e^{Bn}}" />
+
+もうちょっとうまく展開できそう。
+
+## まとめ
+分割方向長さをL、分割数をd、分割の引数をpとした時、各格子幅l_nは以下のように与えられる。  
+<img src="http://latex.codecogs.com/gif.latex?\dpi{150}&space;\large&space;l_n&space;=&space;Ae^{Bn}" title="\large l_n = Ae^{Bn}" />
+
+ただし  
+<img src="http://latex.codecogs.com/gif.latex?\dpi{150}&space;\large&space;A&space;=&space;\frac{L}{\sum_{k=0}^{d}e^{Bk}},B&space;=&space;\frac{\log_ep}{d-1}" title="\large A = \frac{L}{\sum_{k=0}^{10}e^{Bk}},B = \frac{\log_ep}{d-1}" />
+
+最小格子幅はn=1の時  

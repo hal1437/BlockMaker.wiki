@@ -97,10 +97,10 @@ Bについて解く
 
 ### Aの導出
 全ての格子幅の和は、分割方向長さLに等しい。  
-<img src="http://latex.codecogs.com/gif.latex?\dpi{150}&space;\large&space;L&space;=&space;\sum_{n=1}^{10}Ae^{Bn}" title="\large L = \sum_{n=1}^{d}Ae^{Bn}" />
+<img src="http://latex.codecogs.com/gif.latex?\dpi{150}&space;\large&space;L&space;=&space;\sum_{n=1}^{d}Ae^{Bn}" title="\large L = \sum_{n=1}^{d}Ae^{Bn}" />
 
 Aについて解く  
-<img src="http://latex.codecogs.com/gif.latex?\dpi{150}&space;\large&space;A&space;=&space;\frac{L}{\sum_{n=1}^{10}e^{Bn}}" title="\large A = \frac{L}{\sum_{n=1}^{d}e^{Bn}}" />
+<img src="http://latex.codecogs.com/gif.latex?\dpi{150}&space;\large&space;A&space;=&space;\frac{L}{\sum_{n=1}^{d}e^{Bn}}" title="\large A = \frac{L}{\sum_{n=1}^{d}e^{Bn}}" />
 
 もうちょっとうまく展開できそう。
 

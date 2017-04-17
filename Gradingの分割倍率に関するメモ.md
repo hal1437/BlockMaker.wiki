@@ -109,6 +109,6 @@ Aについて解く
 <img src="http://latex.codecogs.com/gif.latex?\dpi{150}&space;\large&space;l_n&space;=&space;Ae^{Bn}" title="\large l_n = Ae^{Bn}" />
 
 ただし  
-<img src="http://latex.codecogs.com/gif.latex?\dpi{150}&space;\large&space;A&space;=&space;\frac{L}{\sum_{k=0}^{d}e^{Bk}},B&space;=&space;\frac{\log_ep}{d-1}" title="\large A = \frac{L}{\sum_{k=0}^{10}e^{Bk}},B = \frac{\log_ep}{d-1}" />
+<img src="http://latex.codecogs.com/gif.latex?\dpi{150}&space;\large&space;A&space;=&space;\frac{L}{\sum_{k=0}^{d}e^{Bk}},B&space;=&space;\frac{\log_ep}{d-1}" title="\large A = \frac{L}{\sum_{k=1}^{10}e^{Bk}},B = \frac{\log_ep}{d-1}" />
 
 最小格子幅はn=1の時  

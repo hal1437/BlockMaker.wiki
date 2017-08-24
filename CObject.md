@@ -10,10 +10,12 @@
 + 他
 
 
-## ジョイント
-+ GetJoint
-+ GetJointNum
-+ GetJointPos
+## 子
++ GetChild
++ GetChildCount
++ SetChild
++ InsertChild
++ GetAllChildren
 
 自身を構成する点群。CPointは自分自身、それ以外は構成するCPointのポインタを返す。  
 **indexは0から**
@@ -21,5 +23,5 @@
 
 ## Create関数
 自身を生成する関数。座標と番号を指定して、その順にジョイントを設定する。
-完了時はtrue、継続時にはfalseを返す。
+CREATE_RESULTを返す。
 
